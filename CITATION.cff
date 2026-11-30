@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Se este trabalho foi útil, cite-o usando os metadados abaixo."
+title: "awesome-skills"
+type: software
+authors:
+  - family-names: "Henrique Rocha de Andrade"
+    given-names: "Pedro"
+repository-code: "https://github.com/pedroiff0/awesome-skills"
