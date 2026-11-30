@@ -182,7 +182,7 @@ Distribuído sob a licença MIT. Texto completo do arquivo [LICENSE](LICENSE):
 ```txt
 MIT License
 
-Copyright (c) 2026 Pedro Henrique Ribeiro de Andrade
+Copyright (c) 2026 Pedro Henrique Rocha de Andrade
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
