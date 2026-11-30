@@ -65,7 +65,7 @@ python3 -c "import json; json.load(open('templates/.../manifest.json')); print('
 
 ## Review model
 
-Follow [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md): fixed comment structure,
+Reviews use a fixed comment structure,
 severity table (🔴 Blocker / 🟠 Maior / 🟡 Menor / 🔵 Nit), and per-category
 rubrics (security, multi-tool compat, docs, verification).
 
